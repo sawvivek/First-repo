@@ -1,2 +1,2 @@
-# First-repo
+# Mini-Project
 This is my first repo.
